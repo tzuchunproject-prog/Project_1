@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main()
+{
+  int data[]={15,8,23,4,16};
+  int key = 23;
+  int i;
+  int found = -1;
+  for(i=0;i<5;i++)
+ {
+   if(data[i]==key)
+    {
+      found=i;
+      break;
+    }
+ }
+if(found!=-1)
+{
+  printf("找到資料!"\n);
+  printf("資料位置：Index%d\n",found);
+}
+else
+{
+printf("找不到資料!\n");
+}
+return0;
+}
